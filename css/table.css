@@ -1,0 +1,27 @@
+table {
+  max-width: 100%;
+  table-layout: fixed;
+  border-collapse: collapse;
+  margin:0 .3rem;
+}
+
+table td {
+  padding: 0.5rem;
+}
+
+tbody tr:nth-child(odd) {
+  background-color: #00000037;
+}
+
+table thead tr {
+  background-color: rgb(33, 33, 33);
+}
+
+table thead th {
+  border: 1px solid #555454;
+  background-color: rgba(126, 125, 125, 0.283);
+}
+
+table tbody tr td {
+  border: 1px solid #555454;
+}
